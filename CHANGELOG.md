@@ -2,6 +2,12 @@
 
 Notable changes to Privateer are documented here.
 
+## [0.4.3] - 2026-11-30
+
+### Added
+- check if ExifTool is present
+- Add links in placeholders
+
 ## [0.4.0] - 2026-11-30
 
 ### Added
